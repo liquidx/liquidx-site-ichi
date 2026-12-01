@@ -3,7 +3,7 @@
 
 	const details: { en: string; ja: string; value: string | string[]; email?: boolean }[] = [
 		{ en: 'Company Name', ja: '商号', value: 'ICHI RESEARCH合同会社' },
-		{ en: 'Corporate Number', ja: '法人番号', value: '8-0104-0303-9635' },
+		{ en: 'Corporate Number', ja: '法人番号', value: '8010403039635' },
 		{ en: 'Representative', ja: '代表者', value: 'シアラスタチュンニン' },
 		{
 			en: 'Address',
